@@ -11,7 +11,7 @@ Local external components for ESPHome:
 external_components:
   - source:
       type: git
-      url: https://github.com/JeWe37/esphome-output-components.git
+      url: https://github.com/JeWe37/esphome-components.git
       ref: main
       path: components
     components: [multipwm, noop]
